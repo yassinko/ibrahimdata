@@ -1,0 +1,324 @@
+{
+  "updatedAt": "2026-12-31T09:44:34.771Z",
+  "totalSports": 6,
+  "sports": {
+    "basketball": {
+      "count": 5,
+      "matches": [
+        {
+          "id": "san-antonio-spurs-vs-charlotte-hornets",
+          "title": "San Antonio Spurs vs Charlotte Hornets",
+          "sport": "basketball",
+          "league": "NBA",
+          "timestamp": 1798740000,
+          "image": "https://streamfree.top/thumbnails/basketball_san-antonio-spurs-vs-charlotte-hornets_San_Antonio_Spurs_vs_Charlotte",
+          "iframe": "https://strmfree.st/embed/basketball/san-antonio-spurs-vs-charlotte-hornets1080p",
+          "team1": "San Antonio Spurs",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "team2": "Charlotte Hornets",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "milwaukee-bucks-vs-atlanta-hawks",
+          "title": "Milwaukee Bucks vs Atlanta Hawks",
+          "sport": "basketball",
+          "league": "NBA",
+          "timestamp": 1798747200,
+          "image": "https://streamfree.top/thumbnails/basketball_milwaukee-bucks-vs-atlanta-hawks_Milwaukee_Bucks_vs_Atlanta_Haw",
+          "iframe": "https://strmfree.st/embed/basketball/milwaukee-bucks-vs-atlanta-hawks1080p",
+          "team1": "Milwaukee Bucks",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+          "team2": "Atlanta Hawks",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "la-clippers-vs-cleveland-cavaliers",
+          "title": "LA Clippers vs Cleveland Cavaliers",
+          "sport": "basketball",
+          "league": "NBA",
+          "timestamp": 1798747200,
+          "image": "https://streamfree.top/thumbnails/basketball_la-clippers-vs-cleveland-cavaliers_LA_Clippers_vs_Cleveland_Caval",
+          "iframe": "https://strmfree.st/embed/basketball/la-clippers-vs-cleveland-cavaliers1080p",
+          "team1": "LA Clippers",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+          "team2": "Cleveland Cavaliers",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "orlando-magic-vs-indiana-pacers",
+          "title": "Orlando Magic vs Indiana Pacers",
+          "sport": "basketball",
+          "league": "NBA",
+          "timestamp": 1798747200,
+          "image": "https://streamfree.top/thumbnails/basketball_orlando-magic-vs-indiana-pacers_Orlando_Magic_vs_Indiana_Pacer",
+          "iframe": "https://strmfree.st/embed/basketball/orlando-magic-vs-indiana-pacers1080p",
+          "team1": "Orlando Magic",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+          "team2": "Indiana Pacers",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "denver-nuggets-vs-minnesota-timberwolves",
+          "title": "Denver Nuggets vs Minnesota Timberwolves",
+          "sport": "basketball",
+          "league": "NBA",
+          "timestamp": 1798750800,
+          "image": "https://streamfree.top/thumbnails/basketball_denver-nuggets-vs-minnesota-timberwolves_Denver_Nuggets_vs_Minnesota_Ti",
+          "iframe": "https://strmfree.st/embed/basketball/denver-nuggets-vs-minnesota-timberwolves1080p",
+          "team1": "Denver Nuggets",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+          "team2": "Minnesota Timberwolves",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        }
+      ]
+    },
+    "hockey": {
+      "count": 5,
+      "matches": [
+        {
+          "id": "pittsburgh-penguins-vs-ottawa-senators",
+          "title": "Pittsburgh Penguins vs Ottawa Senators",
+          "sport": "hockey",
+          "league": "NHL",
+          "timestamp": 1798743600,
+          "image": "https://streamfree.top/thumbnails/hockey_pittsburgh-penguins-vs-ottawa-senators_Pittsburgh_Penguins_vs_Ottawa_",
+          "iframe": "https://strmfree.st/embed/hockey/pittsburgh-penguins-vs-ottawa-senators1080p",
+          "team1": "Pittsburgh Penguins",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+          "team2": "Ottawa Senators",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "carolina-hurricanes-vs-detroit-red-wings",
+          "title": "Carolina Hurricanes vs Detroit Red Wings",
+          "sport": "hockey",
+          "league": "NHL",
+          "timestamp": 1798743600,
+          "image": "https://streamfree.top/thumbnails/hockey_carolina-hurricanes-vs-detroit-red-wings_Carolina_Hurricanes_vs_Detroit",
+          "iframe": "https://strmfree.st/embed/hockey/carolina-hurricanes-vs-detroit-red-wings1080p",
+          "team1": "Carolina Hurricanes",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+          "team2": "Detroit Red Wings",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "montreal-canadiens-vs-tampa-bay-lightning",
+          "title": "Montreal Canadiens vs Tampa Bay Lightning",
+          "sport": "hockey",
+          "league": "NHL",
+          "timestamp": 1798743600,
+          "image": "https://streamfree.top/thumbnails/hockey_montreal-canadiens-vs-tampa-bay-lightning_Montreal_Canadiens_vs_Tampa_Ba",
+          "iframe": "https://strmfree.st/embed/hockey/montreal-canadiens-vs-tampa-bay-lightning1080p",
+          "team1": "Montreal Canadiens",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+          "team2": "Tampa Bay Lightning",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "washington-capitals-vs-columbus-blue-jackets",
+          "title": "Washington Capitals vs Columbus Blue Jackets",
+          "sport": "hockey",
+          "league": "NHL",
+          "timestamp": 1798743600,
+          "image": "https://streamfree.top/thumbnails/hockey_washington-capitals-vs-columbus-blue-jackets_Washington_Capitals_vs_Columbu",
+          "iframe": "https://strmfree.st/embed/hockey/washington-capitals-vs-columbus-blue-jackets1080p",
+          "team1": "Washington Capitals",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+          "team2": "Columbus Blue Jackets",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "st-louis-blues-vs-vegas-golden-knights",
+          "title": "St. Louis Blues vs Vegas Golden Knights",
+          "sport": "hockey",
+          "league": "NHL",
+          "timestamp": 1798747200,
+          "image": "https://streamfree.top/thumbnails/hockey_st-louis-blues-vs-vegas-golden-knights_St_Louis_Blues_vs_Vegas_Golden",
+          "iframe": "https://strmfree.st/embed/hockey/st-louis-blues-vs-vegas-golden-knights1080p",
+          "team1": "St. Louis Blues",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+          "team2": "Vegas Golden Knights",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        }
+      ]
+    },
+    "football": {
+      "count": 4,
+      "matches": [
+        {
+          "id": "dac18f6b-2340-4b28-b4fe-5f4682753764",
+          "title": "RedZone",
+          "sport": "football",
+          "league": "NFL",
+          "timestamp": 1789318200,
+          "image": "https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone",
+          "iframe": "https://strmfree.st/embed/football/redzone1080p",
+          "team1": "",
+          "team1Logo": "",
+          "team2": "",
+          "team2Logo": "",
+          "isExternal": false,
+          "viewers": 11,
+          "additionalSources": []
+        },
+        {
+          "id": "florida-gators-vs-nebraska-cornhuskers",
+          "title": "Florida Gators vs Nebraska Cornhuskers",
+          "sport": "football",
+          "league": "NCAAF",
+          "timestamp": 1798736400,
+          "image": "https://streamfree.top/thumbnails/football_florida-gators-vs-nebraska-cornhuskers_Florida_Gators_vs_Nebraska_Cor",
+          "iframe": "https://strmfree.st/embed/football/florida-gators-vs-nebraska-cornhuskers1080p",
+          "team1": "Florida Gators",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "team2": "Nebraska Cornhuskers",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+          "isExternal": false,
+          "viewers": 1,
+          "additionalSources": []
+        },
+        {
+          "id": "smu-mustangs-vs-ucla-bruins",
+          "title": "SMU Mustangs vs UCLA Bruins",
+          "sport": "football",
+          "league": "NCAAF",
+          "timestamp": 1798743600,
+          "image": "https://streamfree.top/thumbnails/football_smu-mustangs-vs-ucla-bruins_SMU_Mustangs_vs_UCLA_Bruins",
+          "iframe": "https://strmfree.st/embed/football/smu-mustangs-vs-ucla-bruins1080p",
+          "team1": "SMU Mustangs",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+          "team2": "UCLA Bruins",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        },
+        {
+          "id": "usc-trojans-vs-ole-miss-rebels",
+          "title": "USC Trojans vs Ole Miss Rebels",
+          "sport": "football",
+          "league": "NCAAF",
+          "timestamp": 1798749900,
+          "image": "https://streamfree.top/thumbnails/football_usc-trojans-vs-ole-miss-rebels_USC_Trojans_vs_Ole_Miss_Rebels",
+          "iframe": "https://strmfree.st/embed/football/usc-trojans-vs-ole-miss-rebels1080p",
+          "team1": "USC Trojans",
+          "team1Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+          "team2": "Ole Miss Rebels",
+          "team2Logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+          "isExternal": false,
+          "viewers": 0,
+          "additionalSources": []
+        }
+      ]
+    },
+    "racing": {
+      "count": 1,
+      "matches": [
+        {
+          "id": "2e10eb11-1329-49b1-b671-c9f1c9a6785a",
+          "title": "Sky Sports F1",
+          "sport": "racing",
+          "league": "F1",
+          "timestamp": 1782403200,
+          "image": "https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1",
+          "iframe": "https://strmfree.st/embed/racing/skyf11080p",
+          "team1": "",
+          "team1Logo": "",
+          "team2": "",
+          "team2Logo": "",
+          "isExternal": false,
+          "viewers": 6,
+          "additionalSources": []
+        }
+      ]
+    },
+    "tennis": {
+      "count": 1,
+      "matches": [
+        {
+          "id": "4a2030e3-f635-4c34-883b-9039d0d7a9d1",
+          "title": "Sky Sports Tennis",
+          "sport": "tennis",
+          "league": "SKY",
+          "timestamp": 1793095200,
+          "image": "https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis",
+          "iframe": "https://strmfree.st/embed/tennis/skysportstennis1080p",
+          "team1": "",
+          "team1Logo": "",
+          "team2": "",
+          "team2Logo": "",
+          "isExternal": false,
+          "viewers": 6,
+          "additionalSources": []
+        }
+      ]
+    },
+    "cricket": {
+      "count": 2,
+      "matches": [
+        {
+          "id": "ac38ed2a-92dd-4b08-be0b-3cfaefb09b98",
+          "title": "Willow",
+          "sport": "cricket",
+          "league": "WILLOW",
+          "timestamp": 1782662400,
+          "image": "https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow",
+          "iframe": "https://strmfree.st/embed/cricket/willow1080p",
+          "team1": "",
+          "team1Logo": "",
+          "team2": "",
+          "team2Logo": "",
+          "isExternal": false,
+          "viewers": 5,
+          "additionalSources": []
+        },
+        {
+          "id": "227a620a-2548-499c-859d-d552d8c1efcf",
+          "title": "Sky Sports Cricket",
+          "sport": "cricket",
+          "league": "SKY",
+          "timestamp": 1793094600,
+          "image": "https://streamfree.top/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket",
+          "iframe": "https://strmfree.st/embed/cricket/skysportscricket1080p",
+          "team1": "",
+          "team1Logo": "",
+          "team2": "",
+          "team2Logo": "",
+          "isExternal": false,
+          "viewers": 15,
+          "additionalSources": []
+        }
+      ]
+    }
+  }
+}
